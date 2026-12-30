@@ -1,0 +1,6 @@
+{
+  "name": "Parábola 3D · Función Cuadrática en el Deporte",
+  "description": "Laboratorio educativo 3D interactivo para analizar la función cuadrática cóncava hacia abajo (y = ax² + bx + c) a través de 10 escenarios deportivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
